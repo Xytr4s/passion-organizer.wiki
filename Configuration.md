@@ -1,4 +1,4 @@
-# Configuration
+﻿# Configuration
 
 Settings live in **`config.json`** in the app folder, created on first launch. Game folders can also be edited from **Impostazioni** *(Settings)* inside the app; for everything else use Notepad (then **↻ Aggiorna** *(Refresh)*).
 
@@ -25,6 +25,7 @@ Settings live in **`config.json`** in the app folder, created on first launch. G
 | `recenti` *(recent)* | Containers whose games show up in **Recenti** *(Recent)*. If names start with a number (`0042_Name`), that number sets the order. |
 | `steam` | `true` to read Steam libraries from `libraryfolders.vdf`. |
 | `exe_scelti` *(chosen executables)* | Executable picked by hand for a game (filled in by the app when you click *"Usa questo"* (Use this) in the details). |
+| `lingua` *(language)* | Interface language: `it` or `en` (set from Settings). |
 
 ## Steam
 

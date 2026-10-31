@@ -1,4 +1,4 @@
-# Sections guide
+﻿# Sections guide
 
 At the top you'll find the sections, the **↻ Aggiorna** *(Refresh — new scan)* button and **⏻** to quit the app. A progress bar appears during scans and operations.
 
@@ -47,5 +47,6 @@ How the best copy is chosen: see [[How it works|How-it-works]].
 
 ## ⚙️ Impostazioni *(Settings)*
 
+- **Lingua / Language**: switch the interface between Italiano and English.
 - **Start with Windows** checkbox.
 - List of **game folders** (one per line) and **Ricalcola tutto da zero** *(Recalculate everything from scratch)*.

@@ -1,8 +1,8 @@
-# 🎮 Gestore Giochi (Game Manager)
+﻿# 🎮 Gestore Giochi (Game Manager)
 
 Welcome to the **Gestore Giochi** wiki — a Windows app that gathers every game scattered across multiple drives (plain folders, Steam libraries, launchers like Amazon Games or Riot) into a single library, and helps you keep it tidy without risk.
 
-> The app's interface is in Italian. Throughout this wiki, on-screen labels are shown as they appear, followed by a translation — e.g. **Libreria** *(Library)*.
+> The interface is available in **English** and **Italian** (*Settings → Language*). Italian is the default, so this wiki shows the Italian labels followed by their English translation — e.g. **Libreria** *(Library)*.
 
 ## Why it exists
 
