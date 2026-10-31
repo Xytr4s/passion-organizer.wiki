@@ -1,12 +1,12 @@
 ### 🎮 Gestore Giochi
 
 - [[Home|Home]]
-- [[Installazione e avvio|Installazione-e-avvio]]
-- [[Guida alle sezioni|Guida-alle-sezioni]]
-- [[Cornici colorate|Cornici-colorate]]
-- [[Sicurezza|Sicurezza]]
-- [[Configurazione|Configurazione]]
-- [[Come funziona|Come-funziona]]
-- [[Domande frequenti|Domande-frequenti]]
+- [[Installation and startup|Installation-and-startup]]
+- [[Sections guide|Sections-guide]]
+- [[Colored frames|Colored-frames]]
+- [[Safety|Safety]]
+- [[Configuration|Configuration]]
+- [[How it works|How-it-works]]
+- [[FAQ|FAQ]]
 
-[📂 Codice sorgente](https://github.com/Xytr4s/gestore-giochi)
+[📂 Source code](https://github.com/Xytr4s/gestore-giochi)

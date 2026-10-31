@@ -1,34 +1,36 @@
-# 🎮 Gestore Giochi
+# 🎮 Gestore Giochi (Game Manager)
 
-Benvenuto nella wiki del **Gestore Giochi**, un'app per Windows che riunisce in un'unica libreria tutti i giochi sparsi su più dischi — cartelle normali, librerie Steam, launcher come Amazon Games o Riot — e aiuta a tenerli in ordine senza rischi.
+Welcome to the **Gestore Giochi** wiki — a Windows app that gathers every game scattered across multiple drives (plain folders, Steam libraries, launchers like Amazon Games or Riot) into a single library, and helps you keep it tidy without risk.
 
-## Perché esiste
+> The app's interface is in Italian. Throughout this wiki, on-screen labels are shown as they appear, followed by a translation — e.g. **Libreria** *(Library)*.
 
-Chi ha tanti giochi su tanti dischi finisce per avere:
-- copie doppie dello stesso gioco (versioni vecchie, cartelle duplicate);
-- installer e archivi mescolati ai giochi installati;
-- nomi illeggibili (`Cult.of.the.Lamb.v1.2.7.186-GRUPPO`);
-- nessuna idea di cosa occupa spazio e dove.
+## Why it exists
 
-Il Gestore Giochi scansiona i dischi, riconosce i giochi e ti fa vedere tutto in un posto solo, con copertine, pulsante **Gioca** e strumenti per fare pulizia — sempre con anteprima e annulla.
+With lots of games on lots of drives you end up with:
+- duplicate copies of the same game (old versions, copied folders);
+- installers and archives mixed in with installed games;
+- unreadable names (`Cult.of.the.Lamb.v1.2.7.186-GROUP`);
+- no idea what is taking up space, and where.
 
-## In breve
+Gestore Giochi scans your drives, recognizes the games and shows everything in one place — with cover art, a **Play** button and clean-up tools that always come with a preview and undo.
 
-| | |
+## At a glance
+
+| Section | |
 |---|---|
-| 📚 **Libreria** | Tutti i giochi installati, con copertina, disco, dimensione, versione |
-| 🆕 **Recenti** | I giochi della tua cartella "recenti", in ordine di arrivo |
-| 📦 **Installer** | Installer e archivi, con cornice colorata se il gioco è già installato |
-| 👯 **Doppioni** | Copie multiple dello stesso gioco e quanto spazio liberi |
-| 💾 **Spazio** | Occupazione e velocità di ogni disco |
-| 🧹 **Riordina** | Nomi puliti in blocco, annulla ultima operazione |
+| 📚 **Libreria** *(Library)* | Every installed game, with cover, drive, size, version |
+| 🆕 **Recenti** *(Recent)* | Games from your "recent" folder, in order of arrival |
+| 📦 **Installer** | Installers and archives, with a colored frame if the game is already installed |
+| 👯 **Doppioni** *(Duplicates)* | Multiple copies of the same game and how much space you'd free |
+| 💾 **Spazio** *(Space)* | Usage and speed of each drive |
+| 🧹 **Riordina** *(Tidy up)* | Bulk clean renaming, undo last operation |
 
-## Pagine della wiki
+## Wiki pages
 
-1. [[Installazione e avvio|Installazione-e-avvio]]
-2. [[Guida alle sezioni|Guida-alle-sezioni]]
-3. [[Cornici colorate|Cornici-colorate]]
-4. [[Sicurezza: anteprima, annulla, eliminazione|Sicurezza]]
-5. [[Configurazione|Configurazione]]
-6. [[Come funziona il riconoscimento|Come-funziona]]
-7. [[Domande frequenti|Domande-frequenti]]
+1. [[Installation and startup|Installation-and-startup]]
+2. [[Sections guide|Sections-guide]]
+3. [[Colored frames|Colored-frames]]
+4. [[Safety: preview, undo, deletion|Safety]]
+5. [[Configuration|Configuration]]
+6. [[How recognition works|How-it-works]]
+7. [[FAQ|FAQ]]
