@@ -1,6 +1,6 @@
 ﻿# Sections guide
 
-At the top you'll find the sections, the **↻ Aggiorna** *(Refresh — new scan)* button and **⏻** to quit the app. A progress bar appears during scans and operations.
+The **left sidebar** switches between 🎮 **Giochi** *(Games)*, 📺 **Serie TV**, 🎬 **Film**, ⛩️ **Anime** and ⚙️ **Impostazioni** *(Settings)*. This page covers the **Games** section, whose tabs are at the top; for the others see [[Series, movies and anime|Series-movies-anime]]. The **↻ Aggiorna** *(Refresh — new scan)* button and **⏻** (quit) are in the header; a progress bar appears during scans and operations.
 
 ## 📚 Libreria *(Library)*
 
@@ -48,5 +48,6 @@ How the best copy is chosen: see [[How it works|How-it-works]].
 ## ⚙️ Impostazioni *(Settings)*
 
 - **Lingua / Language**: switch the interface between Italiano and English.
+- **📱 Phone**: guided setup of the phone page, see [[Phone sync|Phone-sync]].
 - **Start with Windows** checkbox.
 - List of **game folders** (one per line) and **Ricalcola tutto da zero** *(Recalculate everything from scratch)*.

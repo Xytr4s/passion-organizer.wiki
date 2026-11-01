@@ -1,6 +1,6 @@
 ﻿# 🎮 Gestore Giochi (Game Manager)
 
-Welcome to the **Gestore Giochi** wiki — a Windows app that gathers every game scattered across multiple drives (plain folders, Steam libraries, launchers like Amazon Games or Riot) into a single library, and helps you keep it tidy without risk.
+Welcome to the **Gestore Giochi** wiki — a Windows app that gathers every game scattered across multiple drives (plain folders, Steam libraries, launchers like Amazon Games or Riot) into a single library, helps you keep it tidy without risk, and tracks the **TV series, movies and anime** you watch.
 
 > The interface is available in **English** and **Italian** (*Settings → Language*). Italian is the default, so this wiki shows the Italian labels followed by their English translation — e.g. **Libreria** *(Library)*.
 
@@ -16,7 +16,10 @@ Gestore Giochi scans your drives, recognizes the games and shows everything in o
 
 ## At a glance
 
-| Section | |
+The left sidebar has four sections — 🎮 **Giochi** *(Games)*, 📺 **Serie TV** *(TV Series)*, 🎬 **Film** *(Movies)*, ⛩️ **Anime** —
+plus ⚙️ **Impostazioni** *(Settings)*. The Games section has these tabs:
+
+| Games tab | |
 |---|---|
 | 📚 **Libreria** *(Library)* | Every installed game, with cover, drive, size, version |
 | 🆕 **Recenti** *(Recent)* | Games from your "recent" folder, in order of arrival |
@@ -24,6 +27,9 @@ Gestore Giochi scans your drives, recognizes the games and shows everything in o
 | 👯 **Doppioni** *(Duplicates)* | Multiple copies of the same game and how much space you'd free |
 | 💾 **Spazio** *(Space)* | Usage and speed of each drive |
 | 🧹 **Riordina** *(Tidy up)* | Bulk clean renaming, undo last operation |
+
+Series, movies and anime: seasons and episodes, completed / dropped at episode N, a **Firefox extension** that marks what you watch,
+and a **phone page** synced through your own Google Sheet.
 
 ## Wiki pages
 
@@ -34,3 +40,6 @@ Gestore Giochi scans your drives, recognizes the games and shows everything in o
 5. [[Configuration|Configuration]]
 6. [[How recognition works|How-it-works]]
 7. [[FAQ|FAQ]]
+8. [[Series, movies and anime|Series-movies-anime]]
+9. [[Firefox extension|Firefox-extension]]
+10. [[Phone sync|Phone-sync]]

@@ -8,5 +8,8 @@
 - [[Configuration|Configuration]]
 - [[How it works|How-it-works]]
 - [[FAQ|FAQ]]
+- [[Series, movies and anime|Series-movies-anime]]
+- [[Firefox extension|Firefox-extension]]
+- [[Phone sync|Phone-sync]]
 
 [📂 Source code](https://github.com/Xytr4s/gestore-giochi)

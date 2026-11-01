@@ -40,5 +40,8 @@ Steam libraries are found automatically, on any drive: don't add them to `fonti`
 | `registro.json` | Undoable operations |
 | `eliminati.json` | History of permanent deletions |
 | `app.log` | Server log |
+| `media.json` | Series, movies and anime |
+| `voti.json` | Game ratings |
+| `telefono.json` | Phone sync: script URL, secret code, last result |
 
 They are all local and personal, and excluded from the repository.

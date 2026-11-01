@@ -1,6 +1,23 @@
 # Colored frames
 
-Frames link **installed games** with **installers/archives** of the same game, so you can see at a glance what's already installed and what has a backup.
+Frames tell you two things at once: the **color** links installed games with installers/archives of the same game (what's installed, what has a backup),
+the **shape** is your **rating**.
+
+## Shape: your rating
+
+| Rating | Frame |
+|---|---|
+| 👍 **Bello** *(Good)* | thick wavy |
+| 👌 **Sufficiente** *(Okay)* | thin wavy |
+| 👎 **Brutto** *(Bad)* | sawtooth |
+| none | straight |
+
+Rate a game from its details (buttons at the top) and filter by rating in Library / Recent / Installers.
+The rating applies to all copies of the game and survives moves and renames (stored in `voti.json`).
+**Initial ratings** come from folder prefixes in the recent folder: `x0235 Name` = good, `L0236 Name` = bad
+(space or `_` after the number). *Clean names* keeps these prefixes exactly.
+
+## Color: installers
 
 ## In the Installer section
 
