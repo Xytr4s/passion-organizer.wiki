@@ -41,6 +41,30 @@ Automatic rules:
   (e.g. the localized name used by a site).
 - Filters by status, search, sort by last update / title / rating / year.
 
+## 📅 Anime seasons (MyAnimeList)
+
+In the Anime section, **📅 Stagione** *(Season)* opens the current [MyAnimeList](https://myanimelist.net/anime/season) season,
+**sorted by MAL score**:
+
+- each card: MAL score, members, episodes, genres, synopsis (hover) and **legal streaming platforms** (Crunchyroll, Netflix…);
+- **▶ Guardo** *(Watch)* adds it as *Watching*, **📌 Pianifico** *(Plan)* as *Plan to watch*, **✕** hides it (↺ restores);
+- titles already in your list are recognized (by MyAnimeList id) and show their status;
+- ◀ ▶ and a menu to jump to any season; filters by section (TV new / continuing, ONA, OVA, movies, specials);
+- **🏆 Archivio** *(Archive)*: every downloaded season together, each anime once with its release season, filter by year.
+
+The app downloads seasons **in the background, one every 15 seconds**: first 2020 → now, then backwards to 1917.
+Past seasons are refreshed monthly; the **4 upcoming seasons** daily (sorted by popularity, since they have no scores yet).
+When MyAnimeList hasn't published a future season it shows the current one instead — the app detects this and shows "not published yet".
+A **NEW** badge appears on the button when a new season starts.
+
+## ⬇ Import from AnimeUnity
+
+**⬇ Importa da AnimeUnity** reads the list of a **public** AnimeUnity profile (`https://www.animeunity…/user/NAME/animelist`):
+statuses (*Watching / Completed / Dropped / Plan To Watch*), watched episodes, ratings, favorites (❤), dates, MyAnimeList id.
+- dubbed (ITA) entries stay separate from subbed ones; duplicate rows on the site are merged keeping the most recent;
+- airing series keep their planned total (or "?"), not just the episodes released so far;
+- running it again updates the list: for each anime the most recent change wins (on the site or in the app).
+
 ## 📥 To confirm
 
 Episodes detected by the extension for titles that aren't in your list appear in **Da confermare** *(To confirm)* at the top of the section:

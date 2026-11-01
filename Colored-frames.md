@@ -9,10 +9,12 @@ the **shape** is your **rating**.
 |---|---|
 | 👍 **Bello** *(Good)* | thick wavy |
 | 👌 **Sufficiente** *(Okay)* | thin wavy |
-| 👎 **Brutto** *(Bad)* | sawtooth |
+| 👎 **Brutto** *(Bad)* | **red** sawtooth (bad games are always red, whatever their installer status) |
 | none | straight |
 
-Rate a game from its details (buttons at the top) and filter by rating in Library / Recent / Installers.
+Rate a game from its details (buttons at the top), or press **⭐ Vota i giochi senza voto** *(Rate unrated games)* in Library / Recent:
+one game at a time, recent ones first, keys **1** good · **2** okay · **3** bad · **→** skip · **←** back · **Esc** close.
+Filter by rating in Library / Recent / Installers.
 The rating applies to all copies of the game and survives moves and renames (stored in `voti.json`).
 **Initial ratings** come from folder prefixes in the recent folder: `x0235 Name` = good, `L0236 Name` = bad
 (space or `_` after the number). *Clean names* keeps these prefixes exactly.
