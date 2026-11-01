@@ -24,6 +24,13 @@ Click the 📺 icon in the toolbar:
 - **Counts as watched after N minutes** (default 5) — only time with the tab in the foreground counts.
 - **Mode**: *mark automatically* or *ask for confirmation* (a small box appears on the page).
 
+## Backup of your sites
+
+- Every change to the sites and settings is **copied into PassionOrganizer** automatically. When the extension starts with no
+  sites at all (fresh install, reinstall, new signed version), it takes them back from the app. *(Extension 1.5.0 or later.)*
+- **💾 Esporta su file** *(Export to file)* saves sites and settings as a `.json` file; **📂 Importa da file** *(Import from file)*
+  opens a page where you pick that file (add to the current sites, or replace them).
+
 ## How recognition works
 
 After the watch time, the extension sends the page title and address to the app, which extracts:
