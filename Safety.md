@@ -1,6 +1,6 @@
 # Safety: preview, undo, deletion
 
-Gestore Giochi works on folders weighing tens of GB: every operation is designed so you can't lose anything by mistake.
+PassionOrganizer works on folders weighing tens of GB: every operation is designed so you can't lose anything by mistake.
 
 ## Mandatory preview
 

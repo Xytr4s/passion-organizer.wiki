@@ -1,4 +1,4 @@
-### 🎮 Gestore Giochi
+### ✨ PassionOrganizer
 
 - [[Home|Home]]
 - [[Installation and startup|Installation-and-startup]]
@@ -12,4 +12,4 @@
 - [[Firefox extension|Firefox-extension]]
 - [[Phone sync|Phone-sync]]
 
-[📂 Source code](https://github.com/Xytr4s/gestore-giochi)
+[📂 Source code](https://github.com/Xytr4s/passion-organizer)

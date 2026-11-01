@@ -6,7 +6,7 @@ Your series, movies and anime can be viewed and updated from your phone through 
 ## How it works
 
 ```
- Gestore Giochi (PC)  ⇄  Apps Script + Google Sheet  ⇄  phone page
+ PassionOrganizer (PC)  ⇄  Apps Script + Google Sheet  ⇄  phone page
     every 5 min and           merge: for each title,         +1 episode, watched,
     after every change        the most recent change wins     drop, add titles
 ```

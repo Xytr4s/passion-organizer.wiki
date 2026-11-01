@@ -57,9 +57,22 @@ Past seasons are refreshed monthly; the **4 upcoming seasons** daily (sorted by 
 When MyAnimeList hasn't published a future season it shows the current one instead — the app detects this and shows "not published yet".
 A **NEW** badge appears on the button when a new season starts.
 
-## ⬇ Import from AnimeUnity
+## ⬇ Import your anime list
 
-**⬇ Importa da AnimeUnity** reads the list of a **public** AnimeUnity profile (`https://www.animeunity…/user/NAME/animelist`):
+**⬇ Importa lista** *(Import list)* in the Anime section, from three services:
+
+| Service | What to enter | Note |
+|---|---|---|
+| **MyAnimeList** | your username | the list must be public |
+| **AniList** | your username | the profile must be public |
+| **AnimeUnity** | your profile link | see below |
+
+Statuses, watched episodes, ratings, favorites and dates are imported. Titles already in your list are recognized
+(also across services, through the MyAnimeList id): **no duplicates**. Run it again anytime to update — the most recent change wins.
+
+### AnimeUnity details
+
+It reads the list of a **public** AnimeUnity profile (`https://www.animeunity…/user/NAME/animelist`):
 statuses (*Watching / Completed / Dropped / Plan To Watch*), watched episodes, ratings, favorites (❤), dates, MyAnimeList id.
 - dubbed (ITA) entries stay separate from subbed ones; duplicate rows on the site are merged keeping the most recent;
 - airing series keep their planned total (or "?"), not just the episodes released so far;

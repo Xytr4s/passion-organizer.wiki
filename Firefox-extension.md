@@ -1,7 +1,7 @@
 # Firefox extension
 
-The extension in `estensione-firefox/` marks in Gestore Giochi the episodes and movies you watch in Firefox.
-It talks only to the app running on your PC (`http://127.0.0.1:5577`), so Gestore Giochi must be open.
+The extension in `estensione-firefox/` marks in PassionOrganizer the episodes and movies you watch in Firefox.
+It talks only to the app running on your PC (`http://127.0.0.1:5577`), so PassionOrganizer must be open.
 
 ## Install
 

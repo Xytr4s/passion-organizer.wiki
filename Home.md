@@ -1,6 +1,6 @@
-﻿# 🎮 Gestore Giochi (Game Manager)
+﻿# ✨ PassionOrganizer (Game Manager)
 
-Welcome to the **Gestore Giochi** wiki — a Windows app that gathers every game scattered across multiple drives (plain folders, Steam libraries, launchers like Amazon Games or Riot) into a single library, helps you keep it tidy without risk, and tracks the **TV series, movies and anime** you watch.
+Welcome to the **PassionOrganizer** wiki *(formerly Gestore Giochi)* — a Windows app that gathers every game scattered across multiple drives (plain folders, Steam libraries, launchers like Amazon Games or Riot) into a single library, helps you keep it tidy without risk, and tracks the **TV series, movies and anime** you watch.
 
 > The interface is available in **English** and **Italian** (*Settings → Language*). Italian is the default, so this wiki shows the Italian labels followed by their English translation — e.g. **Libreria** *(Library)*.
 
@@ -12,7 +12,7 @@ With lots of games on lots of drives you end up with:
 - unreadable names (`Cult.of.the.Lamb.v1.2.7.186-GROUP`);
 - no idea what is taking up space, and where.
 
-Gestore Giochi scans your drives, recognizes the games and shows everything in one place — with cover art, a **Play** button and clean-up tools that always come with a preview and undo.
+PassionOrganizer scans your drives, recognizes the games and shows everything in one place — with cover art, a **Play** button and clean-up tools that always come with a preview and undo.
 
 ## At a glance
 

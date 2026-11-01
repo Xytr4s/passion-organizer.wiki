@@ -31,4 +31,4 @@ The first scan reads every folder (slower on USB HDDs). Later scans reuse cached
 Close the window, or **⏻** at the top right.
 
 **How do I turn off start with Windows?**
-Settings → untick *"Apri il Gestore Giochi all'avvio di Windows"*.
+Settings → untick *"Apri il PassionOrganizer all'avvio di Windows"*.

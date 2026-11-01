@@ -24,6 +24,8 @@ Settings live in **`config.json`** in the app folder, created on first launch. G
 | `contenitori` *(containers)* | Subfolders of a source that **are not a game** but contain several (e.g. an `__ins` folder holding new games). `_Installer` subfolders are recognized automatically. |
 | `recenti` *(recent)* | Containers whose games show up in **Recenti** *(Recent)*. If names start with a number (`0042_Name`), that number sets the order. |
 | `steam` | `true` to read Steam libraries from `libraryfolders.vdf`. |
+| `configurato` | `false` on a fresh install: shows the setup wizard |
+| `voti_da_prefisso` | `true` to read ratings from folder prefixes (`x0001 Name` = good, `L0001 Name` = bad) |
 | `exe_scelti` *(chosen executables)* | Executable picked by hand for a game (filled in by the app when you click *"Usa questo"* (Use this) in the details). |
 | `lingua` *(language)* | Interface language: `it` or `en` (set from Settings). |
 

@@ -9,7 +9,7 @@
 ## Installation
 
 1. Download the project: green **Code → Download ZIP** button on GitHub, and extract it to a folder (e.g. `C:\Programs\Gestore giochi`).
-   Or, with git: `git clone https://github.com/Xytr4s/gestore-giochi.git`
+   Or, with git: `git clone https://github.com/Xytr4s/passion-organizer.git`
 2. Open PowerShell in that folder and install the dependencies:
    ```
    pip install -r requirements.txt
@@ -19,9 +19,14 @@
    pythonw app.py
    ```
 
-On first launch the app creates `config.json` and runs the **first scan** of your drives (with a couple of thousand folders it takes a few minutes). The library fills up progressively while scanning.
+On first launch a **setup wizard** appears:
+- choose the language (Italiano / English, preselected from your system);
+- **game folders found automatically** on all drives (folders named Games, Giochi, GOG Games, Epic Games…), already ticked — add others with **Browse…**;
+- Steam libraries are detected automatically;
+- or choose **"I don't have games, only series/movies/anime"**.
 
-> ⚠️ First of all, open **Impostazioni** *(Settings)* and make sure the game folders are yours (see [[Configuration|Configuration]]).
+Then the **first scan** of your drives starts (with a couple of thousand folders it takes a few minutes); the library fills up progressively.
+You can change folders later in **Impostazioni** *(Settings)* (see [[Configuration|Configuration]]).
 
 ## Launch modes
 
@@ -41,4 +46,4 @@ Right-click the desktop → *New → Shortcut* →
 
 ## Start with Windows
 
-In **Impostazioni** *(Settings)* tick *"Apri il Gestore Giochi all'avvio di Windows"* *(Open Gestore Giochi when Windows starts)*. Untick it to disable.
+In **Impostazioni** *(Settings)* tick *"Apri il PassionOrganizer all'avvio di Windows"* *(Open PassionOrganizer when Windows starts)*. Untick it to disable.
