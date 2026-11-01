@@ -9,7 +9,9 @@ It talks only to the app running on your PC (`http://127.0.0.1:5577`), so Passio
 select `estensione-firefox/manifest.json`.
 
 **Keep it permanently:** Firefox only installs signed extensions. Signing is free:
-1. Zip the folder contents (`manifest.json` at the root of the zip; the app folder already contains `estensione-firefox.zip`).
+1. Zip the folder contents (`manifest.json` at the root of the zip; the app folder already contains `estensione-firefox.zip`,
+   and every [release](https://github.com/Xytr4s/passion-organizer/releases) has `PassionOrganizer-firefox-extension.zip`).
+   For an update, raise `version` in `manifest.json` and use **Upload New Version** on the same add-on.
 2. On [addons.mozilla.org](https://addons.mozilla.org/developers/) → *Submit a New Add-on* → **On your own** (unlisted).
 3. Upload the zip; after the automatic review, download the signed `.xpi` and open it in Firefox.
 
@@ -26,7 +28,11 @@ Click the 📺 icon in the toolbar:
 
 After the watch time, the extension sends the page title and address to the app, which extracts:
 - the series name (removing site name and words like *streaming, ITA, SUB ITA, episode…*);
-- season and episode from patterns such as `S02E05`, `2x05`, `Stagione 2 Episodio 5`, `Season 2 Episode 5`, `Ep. 12`, `/ep-12`.
+- season and episode from patterns such as `S02E05`, `S2:E5`, `S2.E5`, `2x05`, `Stagione 2 Episodio 5`, `Season 2 Episode 5`,
+  `Season 4, Ep. 2`, `St. 4 Ep. 2`, `Ep. 12`, `/ep-12`, a trailing `- S2` (season only);
+- from the **address** when it says it explicitly: `?season=1&episode=3`;
+- from the **player bar** when the tab title has no episode (e.g. Prime Video shows "S2 E1 …" only on the video):
+  move the mouse over the video so the bar is visible, then open the popup. *(Extension 1.4.0 or later.)*
 
 Then:
 - title in your list (name or alias) → episode marked (re-watching an older episode changes nothing);
