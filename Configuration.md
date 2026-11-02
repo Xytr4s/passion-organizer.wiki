@@ -45,5 +45,6 @@ Steam libraries are found automatically, on any drive: don't add them to `fonti`
 | `media.json` | Series, movies and anime |
 | `voti.json` | Game ratings |
 | `telefono.json` | Phone sync: script URL, secret code, last result |
+| `tempo.json` | Play and watch sessions, PC use, sleep times entered by hand, sleep goal, stop-time reminder settings and history |
 
 They are all local and personal, and excluded from the repository.

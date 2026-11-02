@@ -32,9 +32,9 @@ You can change folders later in **Impostazioni** *(Settings)* (see [[Configurati
 
 | Command | Effect |
 |---|---|
-| `pythonw app.py` | Its own window, like a regular program (closing it quits the app) |
+| `pythonw app.py` | Its own window, like a regular program. Closing the window keeps the app running in the background (to count play and watch time); **⏻** quits completely |
 | `python app.py --browser` | Opens the interface in your browser at `http://127.0.0.1:5577` |
-| `pythonw app.py --avvio` | Like the first, but refreshes the library after 20 seconds (used at Windows startup) |
+| `pythonw app.py --avvio` | Background only, no window; refreshes the library after 20 seconds (used at Windows startup). Launch PassionOrganizer again to open the window |
 
 The app only runs **on your PC** (`127.0.0.1`): it can't be reached from other computers. The only outside connection is used to download cover art from the Steam store.
 

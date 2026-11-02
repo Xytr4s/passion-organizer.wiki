@@ -17,7 +17,7 @@ PassionOrganizer scans your drives, recognizes the games and shows everything in
 ## At a glance
 
 The left sidebar has four sections — 🎮 **Giochi** *(Games)*, 📺 **Serie TV** *(TV Series)*, 🎬 **Film** *(Movies)*, ⛩️ **Anime** —
-plus ⚙️ **Impostazioni** *(Settings)*. The Games section has these tabs:
+then 📊 **Statistiche** *(Stats)* and 😴 **Sonno** *(Sleep)*, plus ⚙️ **Impostazioni** *(Settings)*. The Games section has these tabs:
 
 | Games tab | |
 |---|---|
@@ -31,6 +31,10 @@ plus ⚙️ **Impostazioni** *(Settings)*. The Games section has these tabs:
 Series, movies and anime: seasons and episodes, completed / dropped at episode N, a **Firefox extension** that marks what you watch,
 and a **phone page** synced through your own Google Sheet.
 
+Time and sleep: a stopwatch for each section, **play and watch time** per category day by day and week by week (on a 168-hour scale),
+trends and patterns (e.g. which weekday you play until late), a **sleep** estimate with sleep debt, and a **stop-time reminder**
+that appears over the game. See [[Time and sleep|Time-and-sleep]].
+
 ## Wiki pages
 
 1. [[Installation and startup|Installation-and-startup]]
@@ -43,3 +47,4 @@ and a **phone page** synced through your own Google Sheet.
 8. [[Series, movies and anime|Series-movies-anime]]
 9. [[Firefox extension|Firefox-extension]]
 10. [[Phone sync|Phone-sync]]
+11. [[Time and sleep|Time-and-sleep]]

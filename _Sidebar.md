@@ -11,5 +11,6 @@
 - [[Series, movies and anime|Series-movies-anime]]
 - [[Firefox extension|Firefox-extension]]
 - [[Phone sync|Phone-sync]]
+- [[Time and sleep|Time-and-sleep]]
 
 [📂 Source code](https://github.com/Xytr4s/passion-organizer)

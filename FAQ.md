@@ -28,7 +28,15 @@ Covers for non-Steam games are fetched slowly in the background: with many games
 The first scan reads every folder (slower on USB HDDs). Later scans reuse cached data and are almost instant.
 
 **How do I quit the app?**
-Close the window, or **⏻** at the top right.
+**⏻** at the top right. Closing the window keeps the app running in the background, so it keeps counting play and watch time.
+
+**The stop-time reminder doesn't show over my game.**
+The game is probably in exclusive fullscreen, which draws over every other window. Switch it to borderless or windowed
+fullscreen in its video settings; otherwise you only hear the sound. See [[Time and sleep|Time-and-sleep]].
+
+**My video time isn't counted.**
+You need the [[Firefox extension|Firefox-extension]] 1.6.0 or later, and the site must be one of your sites in the extension.
+Only time with the video playing counts.
 
 **How do I turn off start with Windows?**
 Settings → untick *"Apri il PassionOrganizer all'avvio di Windows"*.

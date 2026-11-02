@@ -24,6 +24,12 @@ Click the 📺 icon in the toolbar:
 - **Counts as watched after N minutes** (default 5) — only time with the tab in the foreground counts.
 - **Mode**: *mark automatically* or *ask for confirmation* (a small box appears on the page).
 
+## Watch time
+
+From version **1.6.0** the extension also tells the app how long you watch: a signal every 15 seconds, **only while the video
+is playing** (also when the player sits inside a frame of the page). If the app is closed, the signals are kept aside and sent
+later with the right time. The time appears in the stopwatch and in 📊 **Statistiche** *(Stats)*. See [[Time and sleep|Time-and-sleep]].
+
 ## Backup of your sites
 
 - Every change to the sites and settings is **copied into PassionOrganizer** automatically. When the extension starts with no
