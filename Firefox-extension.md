@@ -40,11 +40,15 @@ After the watch time, the extension sends the page title and address to the app,
 - from the **address** when it says it explicitly: `?season=1&episode=3`;
 - from the **player bar** when the tab title has no episode (e.g. Prime Video shows "S2 E1 …" only on the video):
   move the mouse over the video so the bar is visible, then open the popup. *(Extension 1.4.0 or later.)*
+- from the **page data** on sites whose tab title only says "Watch *Show*": series, season and episode are read from
+  the data the site keeps in the page. *(Extension 1.5.2 or later.)*
 
 Then:
 - title in your list (name or alias) → episode marked (re-watching an older episode changes nothing);
 - not in your list → goes to **To confirm** (nothing is added on its own);
 - movie sites → the movie is marked as **Watched**.
+- a **movie on a site set up for series** is recognized too: address `/movie/`, `/movies/`, `/film/`, a heading "— Movie",
+  a page showing a runtime instead of an episode list (Prime Video), or the site's own data. *(Extension 1.5.7 or later.)*
 
 The popup also shows what it recognizes on the current page and has a **Mark now** button.
 
