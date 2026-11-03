@@ -17,7 +17,7 @@ PassionOrganizer scans your drives, recognizes the games and shows everything in
 ## At a glance
 
 The left sidebar has four sections — 🎮 **Giochi** *(Games)*, 📺 **Serie TV** *(TV Series)*, 🎬 **Film** *(Movies)*, ⛩️ **Anime** —
-then 📊 **Statistiche** *(Stats)* and 😴 **Sonno** *(Sleep)*, plus ⚙️ **Impostazioni** *(Settings)*. The Games section has these tabs:
+then 📊 **Statistiche** *(Stats)* and 😴 **Sonno** *(Sleep)*, optionally 📈 **Bot di trading** *(Trading bot)*, plus ⚙️ **Impostazioni** *(Settings)*. The Games section has these tabs:
 
 | Games tab | |
 |---|---|
@@ -48,3 +48,4 @@ that appears over the game. See [[Time and sleep|Time-and-sleep]].
 9. [[Firefox extension|Firefox-extension]]
 10. [[Phone sync|Phone-sync]]
 11. [[Time and sleep|Time-and-sleep]]
+12. [[Trading bot (optional)|Trading-bot]]

@@ -49,5 +49,6 @@ How the best copy is chosen: see [[How it works|How-it-works]].
 
 - **Lingua / Language**: switch the interface between Italiano and English.
 - **📱 Phone**: guided setup of the phone page, see [[Phone sync|Phone-sync]].
+- **📈 Bot di trading** *(Trading bot)*: folder of your trading bot; the section appears only when it is set, see [[Trading bot|Trading-bot]].
 - **Start with Windows** checkbox.
 - List of **game folders** (one per line) and **Ricalcola tutto da zero** *(Recalculate everything from scratch)*.

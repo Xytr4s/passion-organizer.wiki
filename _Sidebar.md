@@ -12,5 +12,6 @@
 - [[Firefox extension|Firefox-extension]]
 - [[Phone sync|Phone-sync]]
 - [[Time and sleep|Time-and-sleep]]
+- [[Trading bot|Trading-bot]]
 
 [📂 Source code](https://github.com/Xytr4s/passion-organizer)
